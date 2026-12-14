@@ -1,29 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Antoine Erl Sanchez">
+  <meta name="description" content="Personal introduction page of Antoine Erl Sanchez">
   <title>Personal Introduction of Antoine Sanchez AKA AE</title>
+  <style>
+    body { background-color: #0f172a; color: #e2e8f0; font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+    .container { max-width: 800px; margin: 0 auto; }
+    .hero { text-align: center; padding: 30px 15px; background: linear-gradient(135deg, #6d28d9, #2563eb); border-radius: 16px; margin-bottom: 20px; }
+    .hero img { border-radius: 50%; border: 4px solid white; object-fit: cover; }
+    .section { background-color: #1e293b; padding: 20px; border-radius: 12px; margin-bottom: 20px; }
+    .section h2 { color: #38bdf8; margin-top: 0; }
+    .highlight { color: #facc15; font-weight: bold; }
+    nav a { color: white; margin: 0 10px; }
+    a { color: #38bdf8; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #475569; padding: 10px; text-align: left; }
+    th { background-color: #334155; }
+    footer { text-align: center; font-size: 14px; color: #94a3b8; }
+  </style>
 </head>
-<body style="background-color: #f4f6f9; font-family: Arial, sans-serif; margin: 40px;">
+<body>
+  <div class="container">
 
-  <h1 style="color: #1a365d;" title="Main Heading">Personal Profile Web page</h1>
+    <div id="top" class="hero">
+      <img src="profile.jpg" alt="Photo of Antoine Erl Sanchez" title="Antoine Erl Sanchez" width="180" height="180">
+      <h1 title="Main Heading">Antoine Erl Sanchez</h1>
+      <p>aka <span class="highlight">AE</span> | BSIT-MI Student | Loves games &amp; arts</p>
+      <nav>
+        <a href="#about" title="Go to About Me">About</a>
+        <a href="#education" title="Go to Education">Education</a>
+        <a href="#interests" title="Go to Interests">Interests</a>
+        <a href="#goals" title="Go to Goals">Goals</a>
+        <a href="#links" title="Go to Links">Links</a>
+      </nav>
+    </div>
 
-  <h2 style="color: #2b6cb0;" title="Student Name">About Me (Antoine Erl Sanchez)</h2>
+    <div id="about" class="section">
+      <h2>About Me</h2>
+      <p>Hi! I'm <span class="highlight">Antoine Erl Sanchez</span>, but you can call me AE. I'm a <strong>BSIT-MI</strong> student. I don't have any IT experience yet, and this page is one of my first steps.</p>
+    </div>
 
-  <p style="font-size: 16px; line-height: 1.6; color: #333333;" title="About Me Details">
-    <strong>About Me</strong><br>
-    I studied Nursery to Prep in Bagong Silang, Elementary in DPCGES, and High School in RTU, and graduated from BJNHS. I am currently studying at APC.<br>
-    <strong>Course:</strong> BSIT-MI<br>
-    <strong>IT Experience:</strong> I don't have any IT experience yet.<br>
-    <strong>Hobbies &amp; Interests:</strong> I like playing video games and doing arts. Also, I like going outside.<br>
-    <strong>Goals In Life / Dream:</strong> My dream is to get rich and help those who are around me.
-  </p>
+    <div id="education" class="section">
+      <h2>Education</h2>
+      <table>
+        <tr>
+          <th>Level</th>
+          <th>School</th>
+        </tr>
+        <tr>
+          <td>Nursery to Prep</td>
+          <td>Bagong Silang</td>
+        </tr>
+        <tr>
+          <td>Elementary</td>
+          <td>DPCGES</td>
+        </tr>
+        <tr>
+          <td>High School</td>
+          <td>RTU, then graduated from BJNHS</td>
+        </tr>
+        <tr>
+          <td>College</td>
+          <td>Currently studying BSIT-MI</td>
+        </tr>
+      </table>
+    </div>
 
-  <h3 style="color: #2b6cb0;" title="Photo Section">Picture Gallery</h3>
-  <img src="profile.jpg" alt="Photo of Antoine Erl Sanchez" title="Antoine Erl Sanchez" width="350" height="350" style="border-radius: 8px;">
+    <div id="interests" class="section">
+      <h2>Hobbies &amp; Interests</h2>
+      <ul>
+        <li>Playing video games</li>
+        <li>Doing arts</li>
+        <li>Going outside</li>
+      </ul>
+    </div>
 
-  <p style="margin-top: 20px;">
-    <a href="../index.html" title="Return to Main Page" style="color: #2b6cb0;">Back to Home Page</a>
-  </p>
+    <div id="goals" class="section">
+      <h2>Goals in Life / Dream</h2>
+      <ol>
+        <li>Get rich</li>
+        <li>Help those who are around me</li>
+      </ol>
+    </div>
 
+    <div id="links" class="section">
+      <h2>Links</h2>
+      <p><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener" title="W3Schools HTML Tutorial">W3Schools HTML Tutorial</a></p>
+      <p><a href="../index.html" title="Return to Main Page">Back to Home Page</a></p>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Antoine Erl Sanchez | <a href="#top" title="Back to top">Back to top</a></p>
+    </footer>
+
+  </div>
 </body>
 </html>
