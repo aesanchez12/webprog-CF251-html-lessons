@@ -136,7 +136,33 @@ footer {
   h1 {
     font-size: 1.6rem;
   }
-  nav a {
-    margin: 3px;
-  }
+}
+/* ---------- Flexbox layout ---------- */
+
+/* Hero: stack the photo, name, tagline and nav in a centered column */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Nav: links in one row, centered, wrapping on small screens */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Cards: Interests and Goals sit side by side */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.cards .section {
+  flex: 1 1 280px;
+  margin-bottom: 0;
 }
